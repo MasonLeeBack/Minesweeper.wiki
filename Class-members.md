@@ -18,6 +18,7 @@ This section contains information about the many classes in OberEngine/Minesweep
 | m_BackgroundColor   | unsigned int             | 0x8    |
 | m_MaxTextureWidth   | int                      | 0xC    |
 | m_MaxTextureHeight  | int                      | 0x10   |
+| m_bSceneDirty       | bool                     | 0x14   |
 | m_CachedBackBuffer  | IDirect3DTexture9*       | 0x18   |
 | field_1C            | unk(4b)                  | 0x1C   |
 | field_20            | unk(4b)                  | 0x20   |
@@ -28,7 +29,7 @@ This section contains information about the many classes in OberEngine/Minesweep
 | m_BackBufferFormat  | D3DFORMAT                | 0x34   |
 | field_38            | unk(4b)                  | 0x38   |
 | m_D3DDevice         | IDirect3DDevice9*        | 0x3C   |
-| field_40            | bool                     | 0x40   |
+| m_bRenderScene      | bool                     | 0x40   |
 | MaterialAlpha1      | Material*                | 0x44   |
 | MaterialAlpha2      | Material*                | 0x48   |
 | MaterialAdditive1   | Material*                | 0x4C   |
