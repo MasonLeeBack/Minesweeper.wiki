@@ -10,7 +10,7 @@ This section contains information about the many classes in OberEngine/Minesweep
 | m_RenderDepth  | int  | 0xC    |
 | m_Windowed     | int  | 0x10   |
 
-###RenderManager
+### RenderManager
 | Member Name         | Type                     | Offset |
 |---------------------|--------------------------|--------|
 | VTABLE              | VTABLE                   | 0x0    |
