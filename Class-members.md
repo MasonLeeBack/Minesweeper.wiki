@@ -15,13 +15,13 @@ This section contains information about the many classes in OberEngine/Minesweep
 |---------------------|--------------------------|--------|
 | VTABLE              | VTABLE                   | 0x0    |
 | m_Format            | D3DFORMAT                | 0x4    |
-| field_8             | unk(4b)                  | 0x8    |
+| m_BackgroundColor   | unsigned int             | 0x8    |
 | m_MaxTextureWidth   | int                      | 0xC    |
 | m_MaxTextureHeight  | int                      | 0x10   |
 | m_CachedBackBuffer  | IDirect3DTexture9*       | 0x18   |
 | field_1C            | unk(4b)                  | 0x1C   |
 | field_20            | unk(4b)                  | 0x20   |
-| field_24            | bool                     | 0x24   |
+| m_bClearCustom      | bool                     | 0x24   |
 | m_Monitor           | HMONITOR                 | 0x28   |
 | m_Materials         | Material**               | 0x2C   |
 | m_InitializeOptions | RenderInitializeOptions* | 0x30   |
