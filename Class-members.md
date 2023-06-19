@@ -48,5 +48,5 @@ This section contains information about the many classes in OberEngine/Minesweep
 | field_84            | unk(4b)                  | 0x84   |
 | field_88            | bool                     | 0x88   |
 | m_bDeviceLost       | bool                     | 0x89   |
-| field_8C            | unk(4b)                  | 0x8C   |
+| m_EngineState       | int                      | 0x8C   |
 
