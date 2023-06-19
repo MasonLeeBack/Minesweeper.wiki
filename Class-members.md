@@ -39,7 +39,7 @@ This section contains information about the many classes in OberEngine/Minesweep
 | field_6C            | bool                     | 0x6C   |
 | m_bHighDPI          | bool                     | 0x6D   |
 | m_bForceFilter      | bool                     | 0x6E   |
-| field_6F            | bool                     | 0x6F   |
+| m_bForceRecreate    | bool                     | 0x6F   |
 | m_RenderScaleX      | float                    | 0x70   |
 | m_RenderScaleY      | float                    | 0x74   |
 | field_78            | unk(4b)                  | 0x78   |
