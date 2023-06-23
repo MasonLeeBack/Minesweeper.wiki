@@ -20,8 +20,8 @@ This section contains information about the many classes in OberEngine/Minesweep
 | m_MaxTextureHeight  | int                      | 0x10   |
 | m_bSceneDirty       | bool                     | 0x14   |
 | m_CachedBackBuffer  | IDirect3DTexture9*       | 0x18   |
-| field_1C            | unk(4b)                  | 0x1C   |
-| field_20            | unk(4b)                  | 0x20   |
+| m_BackBufferWidth   | int                      | 0x1C   |
+| m_BackBufferHeight  | int                      | 0x20   |
 | m_bClearCustom      | bool                     | 0x24   |
 | m_Monitor           | HMONITOR                 | 0x28   |
 | m_Materials         | Material**               | 0x2C   |
@@ -36,7 +36,7 @@ This section contains information about the many classes in OberEngine/Minesweep
 | field_50            | NodeBase*                | 0x50   |
 | field_54            | Array<NodeBase*>         | 0x54   |
 | m_BackgroundSprite  | NodeSprite*              | 0x64   |
-| field_68            | unk(4b)                  | 0x68   |
+| m_Anchor            | int                      | 0x68   |
 | field_6C            | bool                     | 0x6C   |
 | m_bHighDPI          | bool                     | 0x6D   |
 | m_bForceFilter      | bool                     | 0x6E   |
