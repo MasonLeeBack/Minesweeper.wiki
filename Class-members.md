@@ -30,9 +30,9 @@ This section contains information about the many classes in OberEngine/Minesweep
 | field_38            | unk(4b)                  | 0x38   |
 | m_D3DDevice         | IDirect3DDevice9*        | 0x3C   |
 | m_bRenderScene      | bool                     | 0x40   |
-| MaterialAlpha1      | Material*                | 0x44   |
-| MaterialAlpha2      | Material*                | 0x48   |
-| MaterialAdditive1   | Material*                | 0x4C   |
+| m_MaterialAlpha1    | Material*                | 0x44   |
+| m_MaterialAlpha2    | Material*                | 0x48   |
+| m_MaterialAdditive  | Material*                | 0x4C   |
 | field_50            | NodeBase*                | 0x50   |
 | field_54            | Array<NodeBase*>         | 0x54   |
 | m_BackgroundSprite  | NodeSprite*              | 0x64   |
