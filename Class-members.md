@@ -46,7 +46,7 @@ This section contains information about the many classes in OberEngine/Minesweep
 | field_78            | unk(4b)                  | 0x78   |
 | m_RenderTarget      | IDirect3DSurface9*       | 0x7C   |
 | m_RenderTarget2     | IDirect3DSurface9*       | 0x80   |
-| field_84            | unk(4b)                  | 0x84   |
+| m_OffscreenTarget   | IDirect3DSurface9*       | 0x84   |
 | field_88            | bool                     | 0x88   |
 | m_bDeviceLost       | bool                     | 0x89   |
 | m_EngineState       | int                      | 0x8C   |
